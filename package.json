@@ -1,0 +1,15 @@
+{
+    "name": "@gitx/b",
+    "version": "0.0.1",
+    "description": "Commit, build, push, remove intermediates",
+    "main": "dist/index.js",
+    "bin": {
+        "@gitx/b": "dist/index.js"
+    },
+    "author": "jsnpx",
+    "repository": "github:jsnpx/gitx-b",
+    "license": "ISC",
+    "scripts": {
+        "build": "npx -y esbuild src/index.js --bundle --minify --outfile=dist/index.js --platform=node"
+    }
+}
